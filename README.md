@@ -31,7 +31,8 @@ lives in its own repo with its own README.
 | Power | 2S LiPo (7.4 V, 5200 mAh) through the custom QBi_PHAT board |
 | Eyes (camera) | Camera Module 3 Wide, person detection with YOLOv8-nano |
 | Eyes (face) | Two small OLED displays with animated eyes |
-| Other sensors | RPLidar C1, BNO085 IMU, battery voltage and current monitor |
+| Other sensors | BNO085 IMU, battery voltage and current monitor |
+| Room to grow | Space and a connector for a 2D lidar (e.g. RPLidar C1), and a fifth servo port for another chain, such as a 6-DOF arm on the back. Neither is fitted in this release |
 | Voice | USB speaker |
 | Body | PLA, printed on a hobby printer (about one 1 kg roll) |
 | Cost | About $810 in parts at December 2026 prices, PCB included (see the BOM in QBi_cad) |
@@ -89,8 +90,9 @@ version, and these are the known gaps:
   kinematics), with no reinforcement learning.
 - **The IMU is not used.** The BNO085 is mounted on the PHAT and read, but
   nothing uses it for balance or fall detection yet.
-- **No obstacle avoidance.** The lidar runs, but nothing steers around
-  obstacles: when following someone, QBi will walk into furniture.
+- **No obstacle avoidance.** There is no lidar in this release (the body and
+  the board have room for one), so nothing steers around obstacles: when
+  following someone, QBi will walk into furniture.
 
 ## What can be worked on
 
@@ -101,7 +103,10 @@ start:
 - **Simulation and learning:** a URDF from the CAD, then simulation and a
   learned (RL) gait.
 - **Gait:** tuning, faster and smoother walking, using the IMU for balance.
-- **Navigation:** obstacle avoidance and mapping with the lidar.
+- **Navigation:** fit a 2D lidar in the space kept for it (the PHAT already has
+  the connector), then obstacle avoidance and mapping.
+- **Add an arm:** the PHAT's fifth servo port is free for another servo chain,
+  for example a 6-DOF arm on the robot's back.
 - **Vision:** faster person detection, recognising particular people.
 - **Electronics:** a next PHAT revision, for example adding reverse-polarity
   protection.
