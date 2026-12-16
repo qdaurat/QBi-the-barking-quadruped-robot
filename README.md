@@ -10,6 +10,9 @@ Raspberry Pi 5, and a phone app to drive it.
 
 Everything is here: CAD, PCB, software and app, all under the MIT license.
 
+**See it move:** demo videos, and the large CAD files, are in the
+[QBi Google Drive folder](https://drive.google.com/drive/folders/1cRaUvhFcz9JPDIa0vom-MsgyJPUMM_sr?usp=sharing).
+
 ## The repositories
 
 QBi is split into four repositories. This one is the front page; each part
